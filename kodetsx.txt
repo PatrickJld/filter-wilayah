@@ -1,0 +1,8 @@
+import {} from 'react-router-dom';
+
+// Komponen ini merangkum seluruh kebutuhan dalam satu halaman.
+export default function FilterPage() {
+    return (
+        <></>
+    );
+}
