@@ -1,10 +1,9 @@
-import React from "react";
 import ReactDOM from "react-dom/client";
 import {
   createBrowserRouter,
   RouterProvider,
 } from "react-router-dom";
-import FilterPage, { loader } from "./FilterPage";
+import FilterPage, { loader } from "./filterPage"; 
 import "./index.css";
 
 const router = createBrowserRouter([
@@ -15,6 +14,8 @@ const router = createBrowserRouter([
   },
 ]);
 
-ReactDOM.createRoot(document.getElementById("root")).render(
+const rootElement = document.getElementById("root")!;
+
+ReactDOM.createRoot(rootElement).render(
   <RouterProvider router={router} />
 );
